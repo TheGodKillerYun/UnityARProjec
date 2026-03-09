@@ -183,6 +183,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Zombie Crawl
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: f4bfe3a39f2ad244299e6d84e585c4a2, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 219d80a203fff4d48a3e95f65c748810, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -598,6 +602,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Zombie Running
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: f9c2030e73cfecc4cb046fcaf639f31e, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 70e8c460e872c3e4cb811470f1ea0c58, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1007,7 +1015,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 53c45287ce432ef4ca667bdd087982b5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 311463851}
   m_SourcePrefab: {fileID: 100100000, guid: 53c45287ce432ef4ca667bdd087982b5, type: 3}
 --- !u!4 &311463849 stripped
 Transform:
@@ -1019,6 +1030,28 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 53c45287ce432ef4ca667bdd087982b5, type: 3}
   m_PrefabInstance: {fileID: 311463848}
   m_PrefabAsset: {fileID: 0}
+--- !u!95 &311463851
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 311463850}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 53c45287ce432ef4ca667bdd087982b5, type: 3}
+  m_Controller: {fileID: 9100000, guid: 49beb9a5a07610a44ac265de2d0fd262, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1757,6 +1790,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Zombie Walk
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 62b56474cfaf4db448ce1cc523d0b6dd, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: b5d72586cf8e67c4291c118fd990986d, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2821,6 +2858,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Walk Strafe Left
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: cc8412f3bc7515644af6ee63abb07dd3, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: efc3eccb0e99d7f4787d1b51f61d306f, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

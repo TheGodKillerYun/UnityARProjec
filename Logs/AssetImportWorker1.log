@@ -1,9 +1,9 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-thego" at "2026-03-09T14:41:34.6452754Z"
 Built from '6000.3/staging' branch; Version is '6000.3.3f1 (ef04196de0d6) revision 15664153'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'en' Physical Memory: 15610 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-Date: 2026-03-09T14:41:34Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-thego" at "2026-03-09T16:07:29.2767486Z"
+Date: 2026-03-09T16:07:29Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.3f1-x86_64\Editor\Unity.exe
@@ -17,7 +17,7 @@ C:/Users/thego/Desktop/Unity2026/RA_U2A3
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-49940
+56040
 -licensingIpc
 LicenseClient-thego
 -job-worker-count
@@ -65,12 +65,12 @@ C:/Users/thego/Desktop/Unity2026/RA_U2A3
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [17728]  Target information:
+Player connection [14256]  Target information:
 
-Player connection [17728]  * "[IP] 10.16.6.104 [Port] 0 [Flags] 2 [Guid] 583084920 [EditorId] 583084920 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-I0DK21O9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [14256]  * "[IP] 10.16.6.104 [Port] 0 [Flags] 2 [Guid] 1311371918 [EditorId] 1311371918 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-I0DK21O9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17728] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17728] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [14256] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14256] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 3
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -85,22 +85,22 @@ Library Redirect Path: Library/
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              69a43ecc799d4d55b5a42bddb4e7a65c
-  Correlation Id:          68c25430d0459fdf05a76d4a8e6d65e7
-  External correlation Id: 1452228233577421699
+  Session Id:              025afc7402894edd9940082fa95b8ed3
+  Correlation Id:          3e3223a6267a072f8acca5f6eaf6893b
+  External correlation Id: 9060104951085699115
   Machine Id:              3x09T5dcDjyc+NKnDRBwnIVraWk=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-thego" (connect: 0.01s, validation: 0.01s, handshake: 4.28s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-thego-notifications" at "2026-03-09T14:41:38.9364761Z"
-[Licensing::Module] Licensing Background thread has ended after 4.30s
-[Licensing::Module] Licensing is initialized (took 3.73s).
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-thego" (connect: 0.00s, validation: 0.00s, handshake: 1.90s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-thego-notifications" at "2026-03-09T16:07:31.1826996Z"
+[Licensing::Module] Licensing Background thread has ended after 1.91s
+[Licensing::Module] Licensing is initialized (took 1.49s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 4674149428689-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-Refreshing native plugins compatible for Editor in 146.29 ms, found 6 plugins.
-Preloading 2 native plugins for Editor in 29.86 ms.
+Refreshing native plugins compatible for Editor in 103.19 ms, found 6 plugins.
+Preloading 2 native plugins for Editor in 7.32 ms.
 Initialize engine version: 6000.3.3f1 (ef04196de0d6)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/thego/Desktop/Unity2026/RA_U2A3/Assets
@@ -115,48 +115,48 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56172
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56556
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.3f1-x86_64/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 0.010119 seconds.
-- Loaded All Assemblies, in  2.704 seconds
+Registered in 0.007365 seconds.
+- Loaded All Assemblies, in  0.998 seconds
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 822 ms
+Android Extension - Scanning For ADB Devices 617 ms
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.800 seconds
-Domain Reload Profiling: 5498ms
-	BeginReloadAssembly (941ms)
+- Finished resetting the current domain, in  1.695 seconds
+Domain Reload Profiling: 2687ms
+	BeginReloadAssembly (283ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
-		ReleaseScriptingObjects (1ms)
-		CreateAndSetChildDomain (9ms)
-	RebuildCommonClasses (307ms)
-	RebuildNativeTypeToScriptingClass (124ms)
-	initialDomainReloadingComplete (218ms)
-	LoadAllAssembliesAndSetupDomain (1107ms)
-		LoadAssemblies (922ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (92ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (148ms)
+	LoadAllAssembliesAndSetupDomain (435ms)
+		LoadAssemblies (287ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (1091ms)
-			TypeCache.Refresh (1087ms)
-				TypeCache.ScanAssembly (1042ms)
+		AnalyzeDomain (416ms)
+			TypeCache.Refresh (412ms)
+				TypeCache.ScanAssembly (381ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (2801ms)
+	FinalizeReload (1696ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2612ms)
+		SetupLoadedEditorAssemblies (1587ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (1227ms)
-			SetLoadedEditorAssemblies (14ms)
-			BeforeProcessingInitializeOnLoad (460ms)
-			ProcessInitializeOnLoadAttributes (644ms)
-			ProcessInitializeOnLoadMethodAttributes (268ms)
+			InitializePlatformSupportModulesInManaged (816ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (212ms)
+			ProcessInitializeOnLoadAttributes (366ms)
+			ProcessInitializeOnLoadMethodAttributes (182ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -167,8 +167,8 @@ Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
 Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  2.918 seconds
-Refreshing native plugins compatible for Editor in 13.04 ms, found 6 plugins.
+- Loaded All Assemblies, in  2.182 seconds
+Refreshing native plugins compatible for Editor in 8.56 ms, found 6 plugins.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
@@ -177,429 +177,135 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.762 seconds
-Domain Reload Profiling: 5671ms
-	BeginReloadAssembly (770ms)
+- Finished resetting the current domain, in  2.248 seconds
+Domain Reload Profiling: 4422ms
+	BeginReloadAssembly (471ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (46ms)
+		DisableScriptedObjects (18ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (144ms)
-	RebuildCommonClasses (125ms)
+		CreateAndSetChildDomain (83ms)
+	RebuildCommonClasses (115ms)
 	RebuildNativeTypeToScriptingClass (32ms)
-	initialDomainReloadingComplete (141ms)
-	LoadAllAssembliesAndSetupDomain (1841ms)
-		LoadAssemblies (1399ms)
+	initialDomainReloadingComplete (137ms)
+	LoadAllAssembliesAndSetupDomain (1418ms)
+		LoadAssemblies (1019ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (830ms)
-			TypeCache.Refresh (632ms)
-				TypeCache.ScanAssembly (587ms)
-			BuildScriptInfoCaches (151ms)
-			ResolveRequiredComponents (35ms)
-	FinalizeReload (2763ms)
+		AnalyzeDomain (667ms)
+			TypeCache.Refresh (536ms)
+				TypeCache.ScanAssembly (495ms)
+			BuildScriptInfoCaches (101ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (2249ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2063ms)
+		SetupLoadedEditorAssemblies (1694ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (27ms)
-			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (372ms)
-			ProcessInitializeOnLoadAttributes (1486ms)
-			ProcessInitializeOnLoadMethodAttributes (157ms)
-			AfterProcessingInitializeOnLoad (10ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (354ms)
+			ProcessInitializeOnLoadAttributes (1153ms)
+			ProcessInitializeOnLoadMethodAttributes (151ms)
+			AfterProcessingInitializeOnLoad (8ms)
 			EditorAssembliesLoaded (1ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (11ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
-Refreshing native plugins compatible for Editor in 11.97 ms, found 6 plugins.
-Preloading 2 native plugins for Editor in 0.41 ms.
+Refreshing native plugins compatible for Editor in 10.57 ms, found 6 plugins.
+Preloading 2 native plugins for Editor in 0.31 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6310 unused Assets / (4.0 MB). Loaded Objects now: 7248.
-Memory consumption went from 147.6 MB to 143.5 MB.
-Total: 32.730800 ms (FindLiveObjects: 3.245100 ms CreateObjectMapping: 3.474100 ms MarkObjects: 19.738800 ms  DeleteObjects: 6.269200 ms)
+Unloading 6310 unused Assets / (4.3 MB). Loaded Objects now: 7248.
+Memory consumption went from 147.5 MB to 143.1 MB.
+Total: 36.694800 ms (FindLiveObjects: 4.053100 ms CreateObjectMapping: 3.866400 ms MarkObjects: 17.629200 ms  DeleteObjects: 11.141800 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 156878.967167 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbx
-  artifactKey: Guid(62b56474cfaf4db448ce1cc523d0b6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbx using Guid(62b56474cfaf4db448ce1cc523d0b6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72f82a8ddcb23056d30487d35c075d3f') in 0.5129836 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 159
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000052 seconds.
+  Time since last request: 162025.762736 seconds.
   path: Assets/Resources/Models/Characters/Walking.fbx
-  artifactKey: Guid(53c45287ce432ef4ca667bdd087982b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbx using Guid(53c45287ce432ef4ca667bdd087982b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1569a24fb20fff2d8b113162baf738e2') in 0.0712285 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 141
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000101 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Crawl.fbx
-  artifactKey: Guid(f4bfe3a39f2ad244299e6d84e585c4a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Crawl.fbx using Guid(f4bfe3a39f2ad244299e6d84e585c4a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '789919e60539054a6cd4cc54b0faa2e6') in 0.0623055 seconds
+  artifactKey: Guid(53c45287ce432ef4ca667bdd087982b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Models/Characters/Walking.fbx using Guid(53c45287ce432ef4ca667bdd087982b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dae29d858f6303d76063fb6e0bfd7fc0') in 2.0261542 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 145
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000112 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Running.fbx
-  artifactKey: Guid(f9c2030e73cfecc4cb046fcaf639f31e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Running.fbx using Guid(f9c2030e73cfecc4cb046fcaf639f31e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '083e6755c9b36cb1ac54012a6967cb46') in 0.1203001 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 141
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000084 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Running.fbx
-  artifactKey: Guid(f9c2030e73cfecc4cb046fcaf639f31e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Zombie Running.fbx using Guid(f9c2030e73cfecc4cb046fcaf639f31e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7237aa77beede6f524f0da14ae947184') in 1.9509169 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 141
-
-========================================================================
-Received Import Request.
-  Time since last request: 472.897430 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1001_Diffuse.png
-  artifactKey: Guid(358b167ab708021468259e19bc9c18ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Ch10_1001_Diffuse.png using Guid(358b167ab708021468259e19bc9c18ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
- -> (artifact id: 'e9b20a8748e6cb54cab4becc6bab9423') in 0.2860347 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000068 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1001_Glossiness.png
-  artifactKey: Guid(d7714d14921940e409db20f72f26c752) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Ch10_1001_Glossiness.png using Guid(d7714d14921940e409db20f72f26c752) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b37860a69a185ff758b357cdee56f00') in 0.2609103 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000121 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1001_Diffuse.png
-  artifactKey: Guid(358b167ab708021468259e19bc9c18ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Ch10_1001_Diffuse.png using Guid(358b167ab708021468259e19bc9c18ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5148b856c3c11f08111b18b6d64f70e6') in 0.2070933 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000065 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1002_Normal.png
-  artifactKey: Guid(a501d0062886db54ca62a8f9bd6d52a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Ch10_1002_Normal.png using Guid(a501d0062886db54ca62a8f9bd6d52a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f1d78c741ff1e15c85360b0bb04e31c') in 0.1230507 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000056 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1002_Glossiness.png
-  artifactKey: Guid(92002b7d77c98ae45954adb1614b9eb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Ch10_1002_Glossiness.png using Guid(92002b7d77c98ae45954adb1614b9eb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e88d190504e014cab8b00d1088c4b720') in 0.3141094 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000071 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbx
-  artifactKey: Guid(53c45287ce432ef4ca667bdd087982b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbx using Guid(53c45287ce432ef4ca667bdd087982b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '18d2d3614f914d39ec242dea4c43e3f5') in 0.4747861 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 145
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000102 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1001_Specular.png
-  artifactKey: Guid(803c8c88e1961ae4495d9cec99841526) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Ch10_1001_Specular.png using Guid(803c8c88e1961ae4495d9cec99841526) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '616964d5a33e2df9de5b837949d4af1e') in 0.0845075 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000099 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1002_Diffuse.png
-  artifactKey: Guid(4381fc72632d64742a69ea2fe858faa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Ch10_1002_Diffuse.png using Guid(4381fc72632d64742a69ea2fe858faa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f0c6a178b736a5ecc51d34e6c3ec7351') in 0.2437055 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000095 seconds.
-  path: Assets/Resources/Models/Characters/Ch10_1001_Glossiness.png
-  artifactKey: Guid(d7714d14921940e409db20f72f26c752) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Ch10_1001_Glossiness.png using Guid(d7714d14921940e409db20f72f26c752) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '187c1384dd1de2b97422e4d25c72b570') in 0.0900336 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 32.986612 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbm/Ch10_1001_Normal.png
-  artifactKey: Guid(996174334df1fce4d970fdea40e01f93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbm/Ch10_1001_Normal.png using Guid(996174334df1fce4d970fdea40e01f93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ed1ceb0c1b1f4b13feec31a73fa7b43') in 0.2052425 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.918235 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbm/Ch10_1002_Diffuse.png
-  artifactKey: Guid(4381fc72632d64742a69ea2fe858faa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbm/Ch10_1002_Diffuse.png using Guid(4381fc72632d64742a69ea2fe858faa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6dffd8306d0530562eb90b1dc1662ca8') in 0.0956237 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 35.847421 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbm/Textures/Ch10_1001_Specular.png
-  artifactKey: Guid(803c8c88e1961ae4495d9cec99841526) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbm/Textures/Ch10_1001_Specular.png using Guid(803c8c88e1961ae4495d9cec99841526) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0d5f2713e3a98be6ab10dd970fb399b7') in 0.0984395 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000045 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbm/Textures/Ch10_1002_Normal.png
-  artifactKey: Guid(a501d0062886db54ca62a8f9bd6d52a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbm/Textures/Ch10_1002_Normal.png using Guid(a501d0062886db54ca62a8f9bd6d52a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9534001ca6a7749debb4213aaf648ffd') in 0.1540132 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000077 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbm/Textures/Ch10_1002_Specular.png
-  artifactKey: Guid(8eb708d83fa6a3a479106579d1ed1651) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbm/Textures/Ch10_1002_Specular.png using Guid(8eb708d83fa6a3a479106579d1ed1651) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd0e8c96e5b018a98e43967efcc0c7a6e') in 0.0811036 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 22.132694 seconds.
-  path: Assets/Resources/Models/Characters/Walk Strafe Left.fbm/world_war_zombie_diffuse 2.png
-  artifactKey: Guid(d2fd53f6397869d46b8efe5ec1efef56) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Walk Strafe Left.fbm/world_war_zombie_diffuse 2.png using Guid(d2fd53f6397869d46b8efe5ec1efef56) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1bbe821fc2ad59bd5c34d5779490318f') in 0.2752679 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000065 seconds.
-  path: Assets/Resources/Models/Characters/Walk Strafe Left.fbm/world_war_zombie_specular 2.png
-  artifactKey: Guid(a76b1772870049b438ae99a726376f80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Walk Strafe Left.fbm/world_war_zombie_specular 2.png using Guid(a76b1772870049b438ae99a726376f80) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6c95f51d654b6dbc94389ddcf9953090') in 0.1585593 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000078 seconds.
-  path: Assets/Resources/Models/Characters/Walk Strafe Left.fbm/world_war_zombie_specular 1.png
-  artifactKey: Guid(05ab04d14c6ac3342ad223fb382ec846) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Models/Characters/Walk Strafe Left.fbm/world_war_zombie_specular 1.png using Guid(05ab04d14c6ac3342ad223fb382ec846) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '34e7ac9d6cb3c0dcd23b7c5d232eedb2') in 0.1601999 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 47.042918 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbx
-  artifactKey: Guid(53c45287ce432ef4ca667bdd087982b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbx using Guid(53c45287ce432ef4ca667bdd087982b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '62712ceaa91463ccb04b76b5a9e129cf') in 0.1635174 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 139
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000147 seconds.
-  path: Assets/Resources/Models/Characters/Walking.fbm/Materials/Ch10_body.mat
-  artifactKey: Guid(971152faf2618804b9459663d4f2cef6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Walking.fbm/Materials/Ch10_body.mat using Guid(971152faf2618804b9459663d4f2cef6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '66aa16b08e6e3a04ebab0dc8460f4865') in 0.4283152 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 75.874874 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm
-  artifactKey: Guid(9c57a805455b53044902c4948765df4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm using Guid(9c57a805455b53044902c4948765df4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5f0419e62a4f4da198a55157cf7f7ebe') in 0.02627 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000081 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/Materials/body_M.mat
-  artifactKey: Guid(b9bbc0df460ec3c4087d287bb1fa6eb8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/Materials/body_M.mat using Guid(b9bbc0df460ec3c4087d287bb1fa6eb8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '64a45ee3a07132c9ec11bd8b44d9c60e') in 0.0357297 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000075 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbx
-  artifactKey: Guid(62b56474cfaf4db448ce1cc523d0b6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbx using Guid(62b56474cfaf4db448ce1cc523d0b6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd7b17bfb518d81394b1bbf19d83af119') in 0.0546582 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 156
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000087 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_specular.png
-  artifactKey: Guid(ab68fd40c4f822d4a87cb67a21848f64) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_specular.png using Guid(ab68fd40c4f822d4a87cb67a21848f64) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cf28ef7ba9a96b5597676f1d1449a583') in 0.2719107 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000047 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures
-  artifactKey: Guid(1e2c000c7e4400f4ab6b96436710060a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures using Guid(1e2c000c7e4400f4ab6b96436710060a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aa7ec136eb4eff2cd51721d8d778c1df') in 0.026751 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000066 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_normal.png
-  artifactKey: Guid(50ac376bbe6b7774b82a25c4f41822ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_normal.png using Guid(50ac376bbe6b7774b82a25c4f41822ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0929bce6f9aa06c32328679f2b18ed08') in 0.2839552 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 30.031883 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbx
-  artifactKey: Guid(62b56474cfaf4db448ce1cc523d0b6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbx using Guid(62b56474cfaf4db448ce1cc523d0b6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cbfd6ebd14ed64d825ebdd835bf5b1f8') in 0.0732798 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 156
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000062 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_normal 1.png
-  artifactKey: Guid(661d6bef5f074b44ba4fc34229045b19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_normal 1.png using Guid(661d6bef5f074b44ba4fc34229045b19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2e227ee29152346f6347d751165a77f3') in 0.1143499 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000082 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_diffuse 1.png
-  artifactKey: Guid(8521f3ed122ddf84f9bab2a2e5b0439a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/Textures/FuzZombie_diffuse 1.png using Guid(8521f3ed122ddf84f9bab2a2e5b0439a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6e220fc0f4b5b48cb592213dcf55ff3c') in 0.1202425 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 317.725195 seconds.
-  path: Assets/Resources/Models/Characters/Crawler.fbm
-  artifactKey: Guid(522f260da35d4ab43a35aab265bb477e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Crawler.fbm using Guid(522f260da35d4ab43a35aab265bb477e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3c6b7dccfe1b579fd27e6dd238fd1371') in 0.0262675 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000083 seconds.
-  path: Assets/Resources/Models/Characters/Crawler.fbm/zombie_body_diffuse.png
-  artifactKey: Guid(9df9758ca21aa8e4980340deb6c1b838) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Crawler.fbm/zombie_body_diffuse.png using Guid(9df9758ca21aa8e4980340deb6c1b838) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dec2bb4cb7512dfeb1e53976b40ddd9c') in 0.1930901 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000066 seconds.
+  Time since last request: 0.000096 seconds.
   path: Assets/Resources/Models/Characters/Zombie Crawl.fbx
-  artifactKey: Guid(f4bfe3a39f2ad244299e6d84e585c4a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Crawl.fbx using Guid(f4bfe3a39f2ad244299e6d84e585c4a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4f339942c42ece33f3fe4c26bc9f23ad') in 0.3306131 seconds
+  artifactKey: Guid(f4bfe3a39f2ad244299e6d84e585c4a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Models/Characters/Zombie Crawl.fbx using Guid(f4bfe3a39f2ad244299e6d84e585c4a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe55dcbe3ba798d03a42f8d0188f2856') in 0.4097343 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 148
 
 ========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.01 ms, found 6 plugins.
+Preloading 2 native plugins for Editor in 0.19 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (1.7 MB). Loaded Objects now: 7376.
+Memory consumption went from 154.8 MB to 153.2 MB.
+Total: 15.355600 ms (FindLiveObjects: 0.697700 ms CreateObjectMapping: 0.247900 ms MarkObjects: 13.760400 ms  DeleteObjects: 0.647300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
 Received Import Request.
-  Time since last request: 0.000205 seconds.
-  path: Assets/Resources/Models/Characters/Crawler.fbm/zombie_diffuse.png
-  artifactKey: Guid(06a410be7372293499b6ebd07e797de2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Crawler.fbm/zombie_diffuse.png using Guid(06a410be7372293499b6ebd07e797de2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e126bee4e30f74d03ec48467797417b9') in 0.1181286 seconds
+  Time since last request: 247.010670 seconds.
+  path: Assets/Scenes/Escena_IT.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Escena_IT.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '44f91e18d44987dc5ab398c13672aec1') in 0.172309 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000154 seconds.
-  path: Assets/Resources/Models/Characters/Crawler.fbm/zombie_specular.png
-  artifactKey: Guid(cc6fcf258774f564f97cae628bbe64dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Crawler.fbm/zombie_specular.png using Guid(cc6fcf258774f564f97cae628bbe64dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4527151bf993f2291d3c8151382bd6d9') in 0.0928195 seconds
+  Time since last request: 183.233858 seconds.
+  path: Assets/Resources/Models/Characters/Crawler 1.fbm
+  artifactKey: Guid(a35a94c3dea6ae742ae95acbb63ce6f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/Crawler 1.fbm using Guid(a35a94c3dea6ae742ae95acbb63ce6f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b5f3008754ad1cdedf38de6576ebe7ec') in 0.0390166 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 14.236454 seconds.
-  path: Assets/Resources/Models/Characters/Crawler.fbm/ZombieGirl_body_Material.mat
-  artifactKey: Guid(27be5b0baf909ec47b1c6f92778717b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Crawler.fbm/ZombieGirl_body_Material.mat using Guid(27be5b0baf909ec47b1c6f92778717b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '35c2781771b38758060783937c044846') in 0.2722027 seconds
+  Time since last request: 0.000040 seconds.
+  path: Assets/Resources/Models/Characters/Crawler 1.fbm/ZombieGirl_body_Material.mat
+  artifactKey: Guid(333611052f0290249804ef42f98ffd88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/Crawler 1.fbm/ZombieGirl_body_Material.mat using Guid(333611052f0290249804ef42f98ffd88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '010f7c7ae2159f39bb0b23a348a5f291') in 0.2167325 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 28.779515 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/FuzZombie_specular.png
-  artifactKey: Guid(0a80f354254c7e74186dc28461349e7b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/FuzZombie_specular.png using Guid(0a80f354254c7e74186dc28461349e7b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '16f7c9a142dd7950bae369f31156fc22') in 0.0910334 seconds
+  Time since last request: 0.000173 seconds.
+  path: Assets/Resources/Models/Characters/Crawler 1.fbm/zombie_specular.png
+  artifactKey: Guid(9c51893713099d24d890899101513a42) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/Crawler 1.fbm/zombie_specular.png using Guid(9c51893713099d24d890899101513a42) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)[Licensing::Client] Successfully resolved entitlement details
+ -> (artifact id: 'cb28056793c225f69ff1a807dfcb6e3d') in 0.2342632 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/FuzZombie_normal.png
-  artifactKey: Guid(2e0611277481b8d43815e6027b420b14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/FuzZombie_normal.png using Guid(2e0611277481b8d43815e6027b420b14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0c5eb01e57e3764ac30cf48d5e33a8e') in 0.1022895 seconds
+  Time since last request: 0.000088 seconds.
+  path: Assets/Resources/Models/Characters/Crawler 1.fbm/zombie_normal.png
+  artifactKey: Guid(455c672b27942a54cae29e11f3cce133) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/Crawler 1.fbm/zombie_normal.png using Guid(455c672b27942a54cae29e11f3cce133) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0797328b5e6229696263efcd1a86bf64') in 0.0974868 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 11.640417 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/glass_hair_M.mat
-  artifactKey: Guid(7fb1dd7fda377a449aa07e8e3c1d6a57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/glass_hair_M.mat using Guid(7fb1dd7fda377a449aa07e8e3c1d6a57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8d66f68faae52a5b52fb4829af10f96d') in 0.2380099 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 15.044759 seconds.
+  path: Assets/Resources/Models/Characters/AnimatorController1 4.controller
+  artifactKey: Guid(398f64b956b4cb540af2858d525da246) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/AnimatorController1 4.controller using Guid(398f64b956b4cb540af2858d525da246) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2c0cd48ad5ce680871a2cb52cdf6fe74') in 0.0522969 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000065 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Walk.fbm/body_M.mat
-  artifactKey: Guid(808a241fa1375f5419fb9e59d3e1be2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Walk.fbm/body_M.mat using Guid(808a241fa1375f5419fb9e59d3e1be2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a5b7576cb4c22fb049b78a38ebf4b611') in 0.3354663 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 195.370452 seconds.
+  path: Assets/Resources/Models/Characters/AnimatorController.controller
+  artifactKey: Guid(efc3eccb0e99d7f4787d1b51f61d306f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/AnimatorController.controller using Guid(efc3eccb0e99d7f4787d1b51f61d306f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2b7e6aa0f36ee49d011f0b408e9fd9be') in 0.0681787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
 
 ========================================================================
 Received Import Request.
-  Time since last request: 36.920429 seconds.
-  path: Assets/Resources/Models/Characters/Run.fbm/Yakuzombie_normal.png
-  artifactKey: Guid(ba6984d0fee2c904f847e8d606bee484) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Run.fbm/Yakuzombie_normal.png using Guid(ba6984d0fee2c904f847e8d606bee484) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '220ab8d6acf97e574a43505a289af0d3') in 0.1576955 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Resources/Models/Characters/Run.fbm/Yakuzombie_diffuse.png
-  artifactKey: Guid(857b845c9ee9d8c43bc882bb72e82328) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Run.fbm/Yakuzombie_diffuse.png using Guid(857b845c9ee9d8c43bc882bb72e82328) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ec1202c97b700daf1721689664b6da80') in 0.1004743 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000099 seconds.
-  path: Assets/Resources/Models/Characters/Run.fbm/Yakuzombie_specular.png
-  artifactKey: Guid(fe8ad8ce8479c634891dd4ddb0d05eb2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Run.fbm/Yakuzombie_specular.png using Guid(fe8ad8ce8479c634891dd4ddb0d05eb2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '65490fb856054fa6fc7e9ef5b586378b') in 0.1176132 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 11.240931 seconds.
-  path: Assets/Resources/Models/Characters/Zombie Running.fbx
-  artifactKey: Guid(f9c2030e73cfecc4cb046fcaf639f31e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Zombie Running.fbx using Guid(f9c2030e73cfecc4cb046fcaf639f31e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce9b8e09022a9a9432f3e6f9f151b1e0') in 0.0712809 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 139
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000073 seconds.
-  path: Assets/Resources/Models/Characters/Run.fbm/yaku_zombie_material.mat
-  artifactKey: Guid(bdae2f032bb4b384497e0d7659525e14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Models/Characters/Run.fbm/yaku_zombie_material.mat using Guid(bdae2f032bb4b384497e0d7659525e14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db513f2e92ba5b883c2d29b3f3d22c14') in 0.2677058 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 0.000051 seconds.
+  path: Assets/Resources/Models/Characters/AnimatorController1.controller
+  artifactKey: Guid(b5d72586cf8e67c4291c118fd990986d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Models/Characters/AnimatorController1.controller using Guid(b5d72586cf8e67c4291c118fd990986d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '528994b586fa00eff177cbd5a8803f47') in 0.0542823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
 
