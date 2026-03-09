@@ -1,0 +1,2 @@
+C:\Users\thego\Desktop\Unity2026\RA_U2A3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\thego\Desktop\Unity2026\RA_U2A3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
